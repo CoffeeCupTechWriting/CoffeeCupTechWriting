@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="40" viewBox="0 0 120 40" role="img" aria-label="YouTube">
+  <title>YouTube</title>
+  <rect x="1" y="1" width="118" height="38" rx="19" fill="#030202" stroke="#4F983F" stroke-width="1.5"/>
+  <circle cx="21" cy="20" r="13" fill="#F8C32D"/>
+  <path d="M17 13.5 L27.5 20 L17 26.5 Z" fill="#030202"/>
+  <text x="42" y="25.5" font-family="'Open Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F2F5FA">YouTube</text>
+</svg>

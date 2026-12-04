@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="40" viewBox="0 0 172 40" role="img" aria-label="coffeecup.tech">
+  <title>coffeecup.tech</title>
+  <rect x="1" y="1" width="170" height="38" rx="19" fill="#030202" stroke="#4F983F" stroke-width="1.5"/>
+  <circle cx="21" cy="20" r="13" fill="#F8C32D"/>
+  <g fill="none" stroke="#030202" stroke-width="1.8"><circle cx="21" cy="20" r="7.5"/><ellipse cx="21" cy="20" rx="3.2" ry="7.5"/><line x1="13.5" y1="20" x2="28.5" y2="20"/></g>
+  <text x="42" y="25.5" font-family="'Open Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F2F5FA">coffeecup.tech</text>
+</svg>
