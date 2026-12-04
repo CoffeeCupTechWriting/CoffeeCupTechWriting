@@ -32,17 +32,6 @@
 
 ## GitHub activity · Activité GitHub
 
-### Featured project · Projet phare
-
-**[docusaurus-plugin-structured-data](https://github.com/CoffeeCupTechWriting/docusaurus-plugin-structured-data)**: a Docusaurus plugin that generates JSON-LD structured data (schema.org) from the front matter of your Markdown/MDX pages, for SEO and for AI-readable documentation.
-
-<p>
-  <img src="https://img.shields.io/github/stars/CoffeeCupTechWriting/docusaurus-plugin-structured-data?style=flat-square&color=4F983F" alt="GitHub stars">
-  <img src="https://img.shields.io/github/last-commit/CoffeeCupTechWriting/docusaurus-plugin-structured-data?style=flat-square&color=4F983F" alt="Last commit">
-  <img src="https://img.shields.io/github/license/CoffeeCupTechWriting/docusaurus-plugin-structured-data?style=flat-square&color=4F983F" alt="License">
-  <img src="https://img.shields.io/github/languages/top/CoffeeCupTechWriting/docusaurus-plugin-structured-data?style=flat-square&color=4F983F" alt="Top language">
-</p>
-
 ### Communities · Communautés
 
 - [Tech writing webring](https://github.com/caseyrfsmith/webring): a webring for technical writing blogs.
