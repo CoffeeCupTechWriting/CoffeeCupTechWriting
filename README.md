@@ -63,12 +63,16 @@ Version commentée (7 min 23), avec la voix de l'autrice : pourquoi une stratég
 
 ## GitHub activity · Activité GitHub
 
+### Featured project · Projet phare
+
+**[docusaurus-plugin-structured-data](https://github.com/CoffeeCupTechWriting/docusaurus-plugin-structured-data)**: a Docusaurus plugin that generates JSON-LD structured data (schema.org) from the front matter of your Markdown/MDX pages, for SEO and for AI-readable documentation.
+
+<p>
+  <a href="https://www.npmjs.com/package/@coffeecup_tech/docusaurus-plugin-structured-data"><img src="https://img.shields.io/npm/dm/@coffeecup_tech/docusaurus-plugin-structured-data?style=flat-square&color=4F983F&label=npm%20downloads" alt="npm downloads per month"></a>
+  <a href="https://www.npmjs.com/package/@coffeecup_tech/docusaurus-plugin-structured-data"><img src="https://img.shields.io/npm/dt/@coffeecup_tech/docusaurus-plugin-structured-data?style=flat-square&color=055831&label=total%20npm%20downloads" alt="Total npm downloads"></a>
+</p>
+
 ### Communities · Communautés
 
 - [Tech writing webring](https://github.com/caseyrfsmith/webring): a webring for technical writing blogs.
 - [Docusaurus](https://github.com/meta/docusaurus), [awesome-docusaurus](https://github.com/webbertakken/awesome-docusaurus) and [awesome-technical-writing](https://github.com/BolajiAyodeji/awesome-technical-writing): projects I have forked and follow.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=CoffeeCupTechWriting&background=030202&border=4F983F&stroke=1B1B1D&ring=4F983F&fire=F8C32D&currStreakLabel=ECBB38&sideLabels=F2F5FA&currStreakNum=F2F5FA&sideNums=F2F5FA&dates=A7ADB3&border_radius=8">
-  <img src="https://streak-stats.demolab.com/?user=CoffeeCupTechWriting&background=F9F9F9&border=4F983F&stroke=AED084&ring=4F983F&fire=D67B22&currStreakLabel=055831&sideLabels=3F1E08&currStreakNum=3F1E08&sideNums=3F1E08&dates=666677&border_radius=8" alt="GitHub contribution streak for CoffeeCupTechWriting">
-</picture>
